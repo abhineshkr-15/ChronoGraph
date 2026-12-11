@@ -1,0 +1,57 @@
+[
+  {
+    "id": "git_001",
+    "source": "github",
+    "repo": "infotact/platform",
+    "sha": "a1b2c3d",
+    "author": "priya-sharma",
+    "timestamp": "2023-02-10T17:30:00Z",
+    "message": "feat: Add GKE Terraform modules for us-central1 cluster",
+    "files_changed": ["infra/gcp/gke.tf", "infra/gcp/variables.tf"],
+    "pr_number": 142
+  },
+  {
+    "id": "git_002",
+    "source": "github",
+    "repo": "infotact/platform",
+    "sha": "d4e5f6g",
+    "author": "marcus-lee",
+    "timestamp": "2023-03-25T12:00:00Z",
+    "message": "refactor: Replace SQS with GCP Pub/Sub in job-processor service",
+    "files_changed": ["services/job-processor/queue.py", "services/job-processor/config.yaml"],
+    "pr_number": 158
+  },
+  {
+    "id": "git_003",
+    "source": "github",
+    "repo": "infotact/platform",
+    "sha": "h7i8j9k",
+    "author": "marcus-lee",
+    "timestamp": "2023-04-22T03:15:00Z",
+    "message": "fix: Switch Pub/Sub to push subscription with exponential backoff",
+    "files_changed": ["services/job-processor/pubsub_handler.py"],
+    "pr_number": 201
+  },
+  {
+    "id": "git_004",
+    "source": "github",
+    "repo": "infotact/platform",
+    "sha": "l1m2n3o",
+    "author": "priya-sharma",
+    "timestamp": "2023-04-20T20:00:00Z",
+    "message": "chore: DNS cutover to GCP load balancer — AWS ELB decommissioned",
+    "files_changed": ["infra/dns/records.tf"],
+    "pr_number": 198
+  },
+  {
+    "id": "git_005",
+    "source": "github",
+    "repo": "infotact/platform",
+    "sha": "p4q5r6s",
+    "author": "aiko-tanaka",
+    "timestamp": "2023-05-08T11:00:00Z",
+    "message": "docs: Add GCP architecture runbook and migration post-mortem",
+    "files_changed": ["docs/runbooks/gcp-architecture.md", "docs/post-mortems/aws-gcp-2023.md"],
+    "pr_number": 215
+  }
+]

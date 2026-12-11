@@ -1,0 +1,54 @@
+[
+  {
+    "id": "jira_001",
+    "source": "jira",
+    "key": "INFRA-101",
+    "title": "Evaluate GCP migration feasibility",
+    "assignee": "Priya Sharma",
+    "reporter": "Aiko Tanaka",
+    "status": "Done",
+    "created": "2023-01-10T08:00:00Z",
+    "updated": "2023-02-03T14:00:00Z",
+    "description": "Research cost savings, GKE vs EKS, and blockers for migrating the platform from AWS to GCP.",
+    "labels": ["migration", "aws", "gcp", "infrastructure"]
+  },
+  {
+    "id": "jira_002",
+    "source": "jira",
+    "key": "INFRA-115",
+    "title": "Lambda to Cloud Run migration — audit and rewrite",
+    "assignee": "Marcus Lee",
+    "reporter": "Priya Sharma",
+    "status": "Done",
+    "created": "2023-02-05T09:00:00Z",
+    "updated": "2023-03-18T11:30:00Z",
+    "description": "Audit all 47 Lambda functions. Identify AWS-specific dependencies. Rewrite 12 flagged functions for Cloud Run.",
+    "labels": ["migration", "lambda", "cloud-run", "aws"]
+  },
+  {
+    "id": "jira_003",
+    "source": "jira",
+    "key": "INFRA-132",
+    "title": "Replace SQS with GCP Pub/Sub in job pipeline",
+    "assignee": "Marcus Lee",
+    "reporter": "Priya Sharma",
+    "status": "Done",
+    "created": "2023-03-01T10:00:00Z",
+    "updated": "2023-03-25T12:30:00Z",
+    "description": "Replace AWS SQS job queue with GCP Pub/Sub. Update job-processor service. Test throughput and latency.",
+    "labels": ["migration", "sqs", "pubsub", "queue"]
+  },
+  {
+    "id": "jira_004",
+    "source": "jira",
+    "key": "INC-044",
+    "title": "P1 Incident: payment-service latency spike post-GCP cutover",
+    "assignee": "Marcus Lee",
+    "reporter": "On-Call",
+    "status": "Done",
+    "created": "2023-04-22T02:14:00Z",
+    "updated": "2023-04-22T04:00:00Z",
+    "description": "Payment service P99 latency spiked to 4200ms after GCP DNS cutover. Root cause: aggressive Pub/Sub polling. Fix: push subscription with backoff.",
+    "labels": ["incident", "pubsub", "payment-service", "gcp"]
+  }
+]
